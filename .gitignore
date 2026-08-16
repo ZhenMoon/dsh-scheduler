@@ -1,0 +1,9 @@
+# Runtime artifacts — the state file holds schedules and run results.
+.dsh-scheduler/
+.dsh-browser/
+shots/
+profile-*/
+*.png
+
+node_modules/
+*.log
